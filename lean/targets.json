@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-035953-DF64-MaximumKingPackingOnTheTorus",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Let $\\alpha_n$ be the degree of the independence polynomial $I_n$ of the toroidal king graph $G_n$ on $(\\mathbb Z/n\\mathbb Z)^2$ (distinct vertices adjacent iff cyclic distances in both coordinates are at most 1). That is, $\\alpha_n$ is the maximum size of an independent set. For $n\\ge3$, $\\lfloor n/2\\rfloor^2\\le\\alpha_n\\le\\lfloor n^2/4\\rfloor$. In particular $\\alpha_n=n^2/4$ for even $n\\ge4$, and $\\alpha_n/n^2\\to1/4$.",
+          "title": "Maximum king packing on the torus",
+          "value": "This is the maximum number of non-attacking kings on a square toroidal board. It fixes the top degree of the polynomial whose peak coefficient is studied in the main theorem.\n\nThe lower bound takes all vertices with both coordinates even, which gives a number of kings equal to the square of the integer part of half the side length. For the upper bound, every cyclic two-by-two square contains at most one king. Double counting over these squares, which are as many as the vertices, with each vertex lying in four of them, shows that four times the maximum size of an independent set is at most the number of vertices."
+        },
+        "zh": {
+          "statement": "设 $\\alpha_n$ 为 $(\\mathbb Z/n\\mathbb Z)^2$ 上环面王图 $G_n$（不同顶点相邻当且仅当两个坐标的循环距离都至多为 1）的独立多项式 $I_n$ 的次数，即独立集的最大大小。对 $n\\ge3$，$\\lfloor n/2\\rfloor^2\\le\\alpha_n\\le\\lfloor n^2/4\\rfloor$。特别地，偶数 $n\\ge4$ 时 $\\alpha_n=n^2/4$，并且 $\\alpha_n/n^2\\to1/4$。",
+          "title": "环面上的最大王放置数",
+          "value": "这是正方环面棋盘上互不攻击的王的最大个数，它确定了主定理中研究最大系数的那个多项式的最高次数。\n\n下界取两个坐标都为偶数的所有顶点，得到的王数为边长一半的整数部分的平方。上界利用每个循环的二乘二方块至多含一个王；这样的方块与顶点一样多，对它们双重计数，每个顶点属于其中四个，得到最大独立集大小的四倍至多为顶点数。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "Manuscript lines 269–272",
+        "path": "README.md",
+        "prior_credit": "Reproved by Haobo Ma and Wenlin Zhang. The exact formula, which multiplies the side length by the integer part of half the side length, halves the product and takes its integer part, is recorded in A189889 and attributed there to Watkins and Ricci (2004).",
+        "revision": "a39d0dca91ba7b098cf67c196ff49d3acbeb24da",
+        "sha256": "36a65b68e0076dc5bf63baac23d7bd3a97d22b0b52ecab2dc051f33f9d20b651"
+      },
+      "state": "preparing",
+      "target_digest": "45d0c0f0c1ce758332f846d11221faa006fe47315a43582cfaad5ae85a624c51"
+    }
+  }
 }
