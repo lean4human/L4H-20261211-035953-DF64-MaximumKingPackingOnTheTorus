@@ -24,6 +24,30 @@
           "value": "这是正方环面棋盘上互不攻击的王的最大个数，它确定了主定理中研究最大系数的那个多项式的最高次数。\n\n下界取两个坐标都为偶数的所有顶点，得到的王数为边长一半的整数部分的平方。上界利用每个循环的二乘二方块至多含一个王；这样的方块与顶点一样多，对它们双重计数，每个顶点属于其中四个，得到最大独立集大小的四倍至多为顶点数。"
         }
       },
+      "review": {
+        "boundary_cases": "Inclusive bounds; at $n=3$ they read $1\\le\\alpha_3\\le2$ (actually $\\alpha_3=1$ since $I_3=1+9x$).",
+        "correspondence": {
+          "conclusion": "$\\lfloor n/2\\rfloor^2\\le\\alpha_n\\le\\lfloor n^2/4\\rfloor$; $\\alpha_n=n^2/4$ for even $n\\geq4$; $\\alpha_n/n^2\\to1/4$.",
+          "correspondence": "`alpha n` is the maximum cardinality of an independent set of the toroidal king graph. It equals the degree of I_n because c_{n,k} > 0 exactly when an independent set of size k exists. ℕ division `n/2` and `n^2/4` are exactly the source's floors. The bound is stated for n ≥ 3, where the source defines G_n. The equality for even n ≥ 4 is encoded as `4 * alpha n = n^2`; this is equivalent to α_n = n²/4 because 4 ∣ n² for even n, and it avoids a truncation issue. The density limit 1/4 is stated in ℝ along atTop, and values at n < 3 are irrelevant to it.",
+          "definitions": "$\\alpha_n$ is the degree of the independence polynomial $I_n$ of the toroidal king graph $G_n$ on $(\\mathbb Z/n\\mathbb Z)^2$ (distinct vertices adjacent iff cyclic distances in both coordinates are $\\le1$), i.e. the maximum size of an independent set of $G_n$.",
+          "hypotheses": "$n\\geq3$ (bounds); $n\\geq4$ even (equality).",
+          "reviewer": "site-review-qPN9waeYsH1jkDdJ3Q3DDv3t4idWwDZ3uXosyAbrNME",
+          "scope": "Original curated target direct-577fea853a882febf1b1cae5 / written-result only. Source classification and authors retained. No formal proof or new authorship is asserted.",
+          "source_statement": "Let $\\alpha_n$ be the degree of the independence polynomial $I_n$ of the toroidal king graph $G_n$ on $(\\mathbb Z/n\\mathbb Z)^2$ (distinct vertices adjacent iff cyclic distances in both coordinates are at most 1). That is, $\\alpha_n$ is the maximum size of an independent set. For $n\\ge3$, $\\lfloor n/2\\rfloor^2\\le\\alpha_n\\le\\lfloor n^2/4\\rfloor$. In particular $\\alpha_n=n^2/4$ for even $n\\ge4$, and $\\alpha_n/n^2\\to1/4$."
+        },
+        "dependencies": "Even-coordinate construction; each cyclic $2\\times2$ square contains at most one king, and double counting over the $n^2$ such squares.",
+        "domains": "$n\\in\\mathbb N$, $n\\geq3$.",
+        "evidence": {
+          "audit_sha256": "56c9c1fef7f900e7c6e0a17c14589cdcbb9ea71aa39fc09f6ac09fbf25b179a1",
+          "owner_pull_request": 1,
+          "proposal_sha256": "f31bfd76d194b3f7aed078c5a45baf7a0b7506cd6f0696ae2ead9db615d1ef0d"
+        },
+        "nonvacuity": "From the source polynomials: $I_4$ has degree $4=16/4$, $I_5$ has degree $5\\in[4,6]$.",
+        "preparer": "site-publication-a39d0dca91ba7b098cf67c196ff49d3acbeb24da",
+        "reviewer": "site-review-qPN9waeYsH1jkDdJ3Q3DDv3t4idWwDZ3uXosyAbrNME",
+        "source_sha256": "36a65b68e0076dc5bf63baac23d7bd3a97d22b0b52ecab2dc051f33f9d20b651",
+        "target_digest": "45d0c0f0c1ce758332f846d11221faa006fe47315a43582cfaad5ae85a624c51"
+      },
       "source": {
         "authors": [
           "Haobo Ma",
@@ -35,7 +59,7 @@
         "revision": "a39d0dca91ba7b098cf67c196ff49d3acbeb24da",
         "sha256": "36a65b68e0076dc5bf63baac23d7bd3a97d22b0b52ecab2dc051f33f9d20b651"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "45d0c0f0c1ce758332f846d11221faa006fe47315a43582cfaad5ae85a624c51"
     }
   }
